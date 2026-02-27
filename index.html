@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Organisk Synlighet — Bli synlig uten å betale for hvert klikk</title>
+<meta name="description" content="Norges mest komplette kunnskapsbase om organisk synlighet. SEO, innholdsmarkedsføring, organisk trafikk, synlighetsindeks, AI-synlighet og langsiktig merkevarebygging gjennom organiske kanaler.">
+<meta property="og:title" content="Organisk Synlighet — Alt om synlighet i organisk søk">
+<meta property="og:description" content="Forstå, mål og øk din organiske synlighet. Norges mest komplette ressurs.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://organisksynlighet.no">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2310b981'/%3E%3Cpath d='M16 6c-4 6-8 10-8 15a8 8 0 0016 0c0-5-4-9-8-15z' fill='none' stroke='%23fff' stroke-width='2'/%3E%3Cpath d='M16 14v8M13 18l3-4 3 4' fill='none' stroke='%23fff' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,300;1,9..144,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+<style>
+:root{--font-display:'Fraunces',Georgia,serif;--font-body:'DM Sans',-apple-system,sans-serif;--accent:#10b981;--accent2:#34d399;--accent3:#6ee7b7;--bg:#050e09;--bg2:#0a1a10;--text:#e2f0e8}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased}
+body{font-family:var(--font-body);color:var(--text);background:var(--bg);overflow-x:hidden}
+::selection{background:var(--accent);color:#fff}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}
+.nav{position:fixed;top:0;left:0;right:0;z-index:1000;transition:all .4s}
+.nav.scrolled{background:rgba(5,14,9,.92);backdrop-filter:blur(24px) saturate(1.2);border-bottom:1px solid rgba(255,255,255,.04)}
+.nav-inner{max-width:1260px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;height:72px;padding:0 clamp(20px,4vw,48px)}
+.nav-logo{background:none;border:none;cursor:pointer;display:flex;align-items:center;gap:10px;color:var(--text)}
+.nav-logo span{font-size:16px;font-weight:700;font-family:var(--font-display);letter-spacing:-.02em}
+.nav-logo small{font-weight:400;color:rgba(255,255,255,.3);font-size:12px}
+.nav-links{display:flex;align-items:center;gap:4px}
+.nav-item{position:relative}
+.nav-btn{background:none;border:none;color:rgba(255,255,255,.5);font-size:13.5px;font-weight:500;padding:8px 14px;cursor:pointer;font-family:inherit;display:flex;align-items:center;gap:4px;transition:color .2s}
+.nav-btn:hover,.nav-btn.active{color:var(--accent2)}
+.nav-dropdown{position:absolute;top:100%;left:0;min-width:240px;background:rgba(10,26,16,.97);border:1px solid rgba(255,255,255,.06);border-radius:8px;padding:8px 0;backdrop-filter:blur(20px);box-shadow:0 16px 48px rgba(0,0,0,.5);display:none}
+.nav-item:hover .nav-dropdown{display:block}
+.nav-drop-btn{display:flex;align-items:center;gap:10px;width:100%;padding:10px 18px;background:none;border:none;color:rgba(255,255,255,.55);font-size:13.5px;cursor:pointer;font-family:inherit;text-align:left;transition:all .15s}
+.nav-drop-btn:hover{background:rgba(16,185,129,.06);color:var(--text)}
+.nav-drop-btn.active{background:rgba(16,185,129,.08);color:var(--accent2)}
+.btn-accent{padding:9px 22px;background:var(--accent);color:#fff;border:none;font-size:13px;font-weight:600;cursor:pointer;font-family:inherit;border-radius:4px;transition:all .2s}
+.btn-accent:hover{background:var(--accent2);transform:translateY(-1px)}
+.btn-primary{display:inline-flex;align-items:center;gap:10px;padding:15px 32px;background:var(--accent);color:#fff;border:none;font-size:14px;font-weight:600;cursor:pointer;font-family:inherit;border-radius:4px;transition:all .25s}
+.btn-primary:hover{background:var(--accent2);transform:translateY(-2px);box-shadow:0 8px 32px rgba(16,185,129,.25)}
+.btn-outline{display:inline-flex;align-items:center;gap:10px;padding:15px 32px;background:transparent;color:var(--text);border:1px solid rgba(255,255,255,.12);font-size:14px;font-weight:500;cursor:pointer;font-family:inherit;border-radius:4px;transition:all .25s}
+.btn-outline:hover{border-color:var(--accent);color:var(--accent2)}
+.section{padding:100px clamp(20px,4vw,48px)}
+.container{max-width:1260px;margin:0 auto}
+.container-sm{max-width:820px;margin:0 auto}
+.label{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent2)}
+.heading{font-family:var(--font-display);font-weight:300;line-height:1.15;letter-spacing:-.025em}
+.heading em{font-style:italic;font-weight:600}
+.card{width:100%;padding:36px 28px;background:rgba(255,255,255,.012);border:1px solid rgba(255,255,255,.04);cursor:pointer;text-align:left;font-family:inherit;color:var(--text);transition:all .35s;position:relative;overflow:hidden;border-radius:6px}
+.card:hover{border-color:rgba(16,185,129,.3);background:rgba(16,185,129,.02);transform:translateY(-3px)}
+.content-section{margin-bottom:56px;padding-bottom:56px;border-bottom:1px solid rgba(255,255,255,.04)}
+.content-section:last-child{border-bottom:none}
+.content-section h2{font-family:var(--font-display);font-size:clamp(1.3rem,2.5vw,1.7rem);font-weight:500;letter-spacing:-.015em}
+.content-section p{font-size:15.5px;line-height:1.85;color:rgba(255,255,255,.5);margin-bottom:16px}
+.toc{padding:24px 28px;background:rgba(16,185,129,.03);border:1px solid rgba(16,185,129,.08);border-radius:8px;margin-bottom:48px}
+.footer{border-top:1px solid rgba(255,255,255,.04);padding:56px clamp(20px,4vw,48px) 36px}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:32px;margin-bottom:48px}
+.footer-heading{font-size:11px;font-weight:600;color:rgba(255,255,255,.2);letter-spacing:.08em;text-transform:uppercase;margin-bottom:16px}
+.footer-link{display:block;background:none;border:none;font-size:13.5px;color:rgba(255,255,255,.4);cursor:pointer;font-family:inherit;padding:3px 0;transition:color .2s;text-align:left}
+.footer-link:hover{color:var(--accent2)}
+@media(max-width:900px){.nav-links{display:none}.footer-grid{grid-template-columns:1fr 1fr}.cards-grid{grid-template-columns:1fr!important}.hero-stats{grid-template-columns:repeat(2,1fr)!important}}
+::-webkit-scrollbar{width:6px}::-webkit-scrollbar-track{background:var(--bg)}::-webkit-scrollbar-thumb{background:rgba(255,255,255,.1);border-radius:3px}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Organisk Synlighet","url":"https://organisksynlighet.no","description":"Norges mest komplette kunnskapsbase om organisk synlighet","publisher":{"@type":"Organization","name":"Seobyrå.com","parentOrganization":{"@type":"Organization","name":"IT-FIRMA"}}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Hva er organisk synlighet?","acceptedAnswer":{"@type":"Answer","text":"Organisk synlighet er hvor synlig et nettsted er i ubetalte søkeresultater. Det måles gjennom synlighetsindeks og organisk trafikk, og oppnås gjennom SEO, kvalitetsinnhold og autoritetsbygging."}},{"@type":"Question","name":"Hva er forskjellen på organisk og betalt synlighet?","acceptedAnswer":{"@type":"Answer","text":"Organisk synlighet oppnås gjennom SEO og innholdskvalitet uten direkte kostnad per klikk. Betalt synlighet (Google Ads, Facebook Ads) gir umiddelbare resultater men stopper når budsjettet er brukt. Organisk synlighet bygger varig verdi over tid."}},{"@type":"Question","name":"Hvordan måler man organisk synlighet?","acceptedAnswer":{"@type":"Answer","text":"Organisk synlighet måles med synlighetsindeks (fra verktøy som Sistrix, Ahrefs eller SEMrush), organisk trafikk i Google Analytics, søkeordrangeringer i Google Search Console, og andel organisk trafikk av total trafikk."}}]}</script>
+</head>
+<body>
+<div id="app"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.2.0/umd/react.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.2.0/umd/react-dom.production.min.js"></script>
+<script>
+const e=React.createElement,{useState,useEffect,useRef,useCallback,createContext,useContext}=React;
+const Ic={
+  Leaf:({s=24,c="currentColor"})=>e("svg",{width:s,height:s,viewBox:"0 0 24 24",fill:"none",stroke:c,strokeWidth:"1.5",strokeLinecap:"round",strokeLinejoin:"round"},e("path",{d:"M17 8C8 10 5.9 16.17 3.82 21.34l1.89.66.95-2.3c.48.17.98.3 1.34.3C19 20 22 3 22 3c-1 2-8 2.25-13 3.25S2 11.5 2 13.5s1.75 3.75 1.75 3.75"})),
+  Eye:({s=24,c="currentColor"})=>e("svg",{width:s,height:s,viewBox:"0 0 24 24",fill:"none",stroke:c,strokeWidth:"1.5"},e("path",{d:"M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"}),e("circle",{cx:12,cy:12,r:3})),
+  Chart:({s=24,c="currentColor"})=>e("svg",{width:s,height:s,viewBox:"0 0 24 24",fill:"none",stroke:c,strokeWidth:"1.5",strokeLinecap:"round"},e("path",{d:"M3 3v18h18"}),e("path",{d:"M7 16l4-8 4 4 5-9"})),
+  Pencil:({s=24,c="currentColor"})=>e("svg",{width:s,height:s,viewBox:"0 0 24 24",fill:"none",stroke:c,strokeWidth:"1.5",strokeLinecap:"round",strokeLinejoin:"round"},e("path",{d:"M17 3a2.83 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3z"})),
+  Globe:({s=24,c="currentColor"})=>e("svg",{width:s,height:s,viewBox:"0 0 24 24",fill:"none",stroke:c,strokeWidth:"1.5"},e("circle",{cx:12,cy:12,r:10}),e("ellipse",{cx:12,cy:12,rx:4,ry:10}),e("path",{d:"M2 12h20"})),
+  Robot:({s=24,c="currentColor"})=>e("svg",{width:s,height:s,viewBox:"0 0 24 24",fill:"none",stroke:c,strokeWidth:"1.5",strokeLinecap:"round",strokeLinejoin:"round"},e("rect",{x:4,y:8,width:16,height:12,rx:2}),e("path",{d:"M12 2v6"}),e("circle",{cx:9,cy:13,r:1}),e("circle",{cx:15,cy:13,r:1}),e("path",{d:"M9 17h6"}),e("circle",{cx:12,cy:2,r:1})),
+  MapPin:({s=24,c="currentColor"})=>e("svg",{width:s,height:s,viewBox:"0 0 24 24",fill:"none",stroke:c,strokeWidth:"1.5"},e("path",{d:"M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"}),e("circle",{cx:12,cy:9,r:2.5})),
+  Gauge:({s=24,c="currentColor"})=>e("svg",{width:s,height:s,viewBox:"0 0 24 24",fill:"none",stroke:c,strokeWidth:"1.5",strokeLinecap:"round"},e("circle",{cx:12,cy:12,r:10}),e("path",{d:"M12 6v6l4 2"})),
+  Target:({s=24,c="currentColor"})=>e("svg",{width:s,height:s,viewBox:"0 0 24 24",fill:"none",stroke:c,strokeWidth:"1.5"},e("circle",{cx:12,cy:12,r:10}),e("circle",{cx:12,cy:12,r:6}),e("circle",{cx:12,cy:12,r:2})),
+  Shield:({s=24,c="currentColor"})=>e("svg",{width:s,height:s,viewBox:"0 0 24 24",fill:"none",stroke:c,strokeWidth:"1.5",strokeLinecap:"round",strokeLinejoin:"round"},e("path",{d:"M12 2l8 4v6c0 5.5-3.8 10.7-8 12-4.2-1.3-8-6.5-8-12V6l8-4z"})),
+  Book:({s=24,c="currentColor"})=>e("svg",{width:s,height:s,viewBox:"0 0 24 24",fill:"none",stroke:c,strokeWidth:"1.5",strokeLinecap:"round",strokeLinejoin:"round"},e("path",{d:"M4 19.5A2.5 2.5 0 0 1 6.5 17H20"}),e("path",{d:"M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"})),
+  Arrow:({s=24,c="currentColor"})=>e("svg",{width:s,height:s,viewBox:"0 0 24 24",fill:"none",stroke:c,strokeWidth:"1.5",strokeLinecap:"round",strokeLinejoin:"round"},e("path",{d:"M5 12h14"}),e("path",{d:"M12 5l7 7-7 7"})),
+  ChevDown:({s=14,c="currentColor"})=>e("svg",{width:s,height:s,viewBox:"0 0 24 24",fill:"none",stroke:c,strokeWidth:"2",strokeLinecap:"round"},e("path",{d:"M6 9l6 6 6-6"})),
+  Network:({s=24,c="currentColor"})=>e("svg",{width:s,height:s,viewBox:"0 0 24 24",fill:"none",stroke:c,strokeWidth:"1.5"},e("circle",{cx:12,cy:5,r:3}),e("circle",{cx:5,cy:19,r:3}),e("circle",{cx:19,cy:19,r:3}),e("path",{d:"M12 8v3M9.5 13.5L6.5 16.5M14.5 13.5l3 3"})),
+  Layers:({s=24,c="currentColor"})=>e("svg",{width:s,height:s,viewBox:"0 0 24 24",fill:"none",stroke:c,strokeWidth:"1.5",strokeLinecap:"round",strokeLinejoin:"round"},e("path",{d:"M12 2L2 7l10 5 10-5-10-5z"}),e("path",{d:"M2 17l10 5 10-5"}),e("path",{d:"M2 12l10 5 10-5"})),
+};
+function Reveal({children,delay=0,style={}}){const[v,setV]=useState(false),ref=useRef(null);useEffect(()=>{const o=new IntersectionObserver(([en])=>{if(en.isIntersecting){setV(true);o.disconnect()}},{threshold:.1});if(ref.current)o.observe(ref.current);return()=>o.disconnect()},[]);return e("div",{ref,style:{...style,opacity:v?1:0,transform:v?"translateY(0)":"translateY(36px)",transition:`opacity .7s cubic-bezier(.16,1,.3,1) ${delay}s, transform .7s cubic-bezier(.16,1,.3,1) ${delay}s`}},children)}
+const Ctx=createContext({page:"hjem",go:()=>{}});
+
+const P={
+"hva-er-organisk-synlighet":{title:"Hva er organisk synlighet?",sub:"Grunnleggende forståelse",icon:"Eye",hero:"Organisk synlighet er et mål på hvor synlig et nettsted er i ubetalte søkeresultater. Det er summen av alle rangeringer, søkevolum og posisjoner — og representerer den langsiktige verdien av din digitale tilstedeværelse.",secs:[
+{t:"Definisjon",c:"Organisk synlighet måler hvor ofte og hvor høyt nettstedet ditt vises i ubetalte (organiske) søkeresultater. En høy organisk synlighet betyr at nettstedet ditt rangerer godt for mange relevante søkeord med betydelig søkevolum.\n\nOrganisk synlighet er det motsatte av betalt synlighet (annonser). Mens annonser gir umiddelbar eksponering som stopper når budsjettet er brukt, bygger organisk synlighet varig verdi som vedvarer og vokser over tid."},
+{t:"Hvorfor organisk synlighet er viktig",c:"68 % av all nettrafikk kommer fra organisk og betalt søk (BrightEdge). Organisk trafikk står for over 50 % av all netthandel i Norge. 65 % av brukere klikker på minst ett organisk resultat. Organisk trafikk er «gratis» per klikk — du betaler ikke for hver besøkende.\n\nFor bedrifter betyr høy organisk synlighet: stabil trafikk uten løpende annonsekostnader, høyere troverdighet (brukere stoler mer på organiske resultater enn annonser), og en konkurransefordel som er vanskelig for konkurrenter å kopiere raskt."},
+{t:"Organisk synlighet i 2026",c:"Organisk synlighet handler ikke lenger bare om Google-rangering. I 2026 inkluderer det: tradisjonelle søkeresultater, Google AI Overviews (bli sitert av AI), synlighet i ChatGPT og Perplexity (AEO), lokal synlighet i Google Maps, sosiale medier som nå indekseres av Google, og omtale i bransjepublikasjoner og fagmiljøer.\n\nGartner spår at trafikken fra tradisjonelt organisk søk vil falle med 25 % innen 2026 på grunn av AI-svar. Men den totale organiske synligheten — inkludert AI-plattformer — kan øke for bedrifter som tilpasser seg."}
+]},
+
+"organisk-vs-betalt":{title:"Organisk vs. betalt synlighet",sub:"To strategier, ulik verdi",icon:"Target",hero:"Organisk og betalt synlighet er to fundamentalt forskjellige tilnærminger til digital synlighet. De fleste bedrifter trenger begge, men forholdet mellom dem bør reflektere langsiktige mål.",secs:[
+{t:"Organisk synlighet: styrker og svakheter",c:"Styrker: Ingen kostnad per klikk. Bygger varig autoritet og troverdighet. Gir stabil, forutsigbar trafikk over tid. Brukere stoler mer på organiske resultater. Skaper merkevarebygging gjennom ekspertinnhold.\n\nSvakheter: Tar 3-12 måneder å bygge. Krever kontinuerlig innholdsproduksjon og vedlikehold. Resultater er ikke garantert — avhenger av konkurranse og algoritmeoppdateringer."},
+{t:"Betalt synlighet: styrker og svakheter",c:"Styrker: Umiddelbare resultater — synlighet fra dag 1. Presis målretting etter demografi, lokasjon, interesser. Full kontroll over budsjett og eksponering. Ideell for kampanjer, produktlanseringer og sesongbasert salg.\n\nSvakheter: Stopper umiddelbart når budsjettet er brukt opp. Kostnad per klikk øker i konkurranseutsatte bransjer. Lavere tillitsverdi — brukere vet at det er annonser. Ingen varig effekt på merkevareautoritet."},
+{t:"Den optimale balansen",c:"Best practice er å bruke betalt synlighet for umiddelbare behov (produktlanseringer, sesongkampanjer, testing av søkeord) mens du bygger organisk synlighet for langsiktig vekst. Over tid bør andelen organisk trafikk øke mens avhengigheten av betalt reduseres.\n\nEn tommelfingerregel: nye nettsteder bør investere 60-70 % i betalt og 30-40 % i organisk. Etter 12-18 måneder med SEO-arbeid kan forholdet snus til 30 % betalt og 70 % organisk."},
+{t:"ROI-sammenligning",c:"Organisk SEO har typisk 5-12x ROI over 3 år, mens Google Ads gir 2-4x ROI. Men SEO krever tålmodighet — break-even kommer typisk etter 6-9 måneder.\n\nFor norske bedrifter: gjennomsnittlig kostnad per klikk i Google Ads varierer fra 5-50 kr avhengig av bransje. En bedrift som får 1 000 organiske klikk per måned sparer 5 000-50 000 kr/mnd i annonsebudsjett."}
+]},
+
+"organisk-trafikk":{title:"Organisk trafikk",sub:"Forstå og øk dine organiske besøk",icon:"Chart",hero:"Organisk trafikk er besøk til nettstedet ditt fra ubetalte søkeresultater. Det er den mest verdifulle trafikktypen for de fleste bedrifter fordi den er gratis, forutsigbar og skalerbar.",secs:[
+{t:"Hva er organisk trafikk?",c:"Organisk trafikk er besøkende som finner nettstedet ditt gjennom ubetalte søkeresultater i søkemotorer som Google, Bing og andre. I Google Analytics identifiseres denne trafikken under kanalen 'Organic Search'.\n\n58 millioner søk gjøres daglig i Norge. Med riktig SEO-strategi kan en betydelig andel av disse søkene lede til ditt nettsted — uten at du betaler per klikk."},
+{t:"Drivere for organisk trafikk",c:"Søkeordrangeringer: Jo høyere du rangerer for relevante søkeord, jo mer trafikk. Posisjon 1 får ca. 31 % av alle klikk, posisjon 2 får 15 %, posisjon 3 får 11 %. Posisjon 10 får bare 2-3 %.\n\nSøkevolum: Søkeord med høyt volum gir mer trafikk, men har typisk høyere konkurranse. Long-tail søkeord (3+ ord) har lavere volum men høyere konverteringsrate.\n\nKlikkrate (CTR): En optimalisert tittel og meta description kan øke CTR med 20-50 % uten å endre rangering."},
+{t:"Hvordan øke organisk trafikk",c:"Innholdsstrategi: Publiser systematisk innhold som dekker alle faser av kundereisen. Topical authority: Bli den mest komplette kilden innenfor ditt emne. Teknisk SEO: Sørg for rask lasting, mobilvennlighet og korrekt indeksering. Lenkebygging: Bygg domeneautoritet gjennom kvalitetslenker.\n\nContent refresh: Oppdater eksisterende innhold med nye fakta, statistikk og perspektiver. Sider som oppdateres jevnlig beholder og øker sine rangeringer."},
+{t:"Organisk trafikk vs. andre kanaler",c:"Organisk søk: 53 % av all nettrafikk. Høyest konverteringsrate etter direkte trafikk. Betalt søk: 15 % av nettrafikk. Dyrere men mer kontrollerbart. Sosiale medier: 5-10 % av nettrafikk. Best for merkevarebygging. Direkte: 20 % av nettrafikk. Indikerer merkekjennskap. Referral: 5-8 %. Trafikk fra andre nettsteder.\n\nFor de fleste bedrifter bør organisk søk være den største trafikkkanalen. Hvis det ikke er det, er det et tegn på at SEO-arbeidet bør prioriteres."}
+]},
+
+"synlighetsindeks":{title:"Synlighetsindeks",sub:"Mål din organiske synlighet",icon:"Gauge",hero:"Synlighetsindeks er en aggregert metrikk som måler et nettsteds totale organiske synlighet i søkemotorer. Det er den viktigste enkeltmetrikken for å vurdere SEO-ytelse over tid.",secs:[
+{t:"Hva er en synlighetsindeks?",c:"En synlighetsindeks beregnes ved å kombinere alle søkeord et nettsted rangerer for, deres søkevolum, og nettstedets posisjon for hvert søkeord. Jo flere søkeord med høyt volum du rangerer høyt for, desto høyere synlighetsindeks.\n\nSynlighetsindeksen gir et helhetsbilde som enkeltrangeringer ikke kan gi. Et nettsted kan miste posisjon 1 for ett søkeord men fortsatt øke i total synlighet fordi det har forbedret seg på 50 andre søkeord."},
+{t:"Verktøy for synlighetsindeks",c:"Sistrix Visibility Index: Den mest etablerte synlighetsindeksen i Europa. Basert på et fast sett med søkeord og oppdateres ukentlig. Ahrefs Domain Rating + Traffic Value: Kombinerer domeneautoritet med estimert trafikkverdi. SEMrush Visibility: Søkeordsbasert synlighetsberegning. Searchmetrics SEO Visibility: Avansert synlighetsindeks med bransjebenchmarks.\n\nFor det norske markedet er Sistrix og Ahrefs de mest brukte verktøyene."},
+{t:"Tolkning av synlighetsindeks",c:"Synlighetsindeksen bør alltid sees i kontekst: sammenlign med konkurrenter i din bransje, spor utvikling over tid (trend er viktigere enn absolutt verdi), og korreler med faktisk organisk trafikk i Google Analytics.\n\nFall i synlighetsindeks kan skyldes: Google core updates, tekniske problemer, tap av lenker, innholdsforfall, eller at konkurrenter har forbedret seg. Økning indikerer at SEO-arbeidet gir resultater."}
+]},
+
+"innholdsmarkedsforing":{title:"Innholdsmarkedsføring",sub:"Innhold som bygger synlighet",icon:"Pencil",hero:"Innholdsmarkedsføring er strategien bak å skape og distribuere verdifullt, relevant innhold for å tiltrekke og beholde en definert målgruppe. Det er den viktigste driveren for organisk synlighet.",secs:[
+{t:"Innhold som SEO-driver",c:"Google belønner nettsteder som konsekvent publiserer høykvalitets, relevant innhold. Hver ny side er en ny mulighet til å rangere for et søkeord og tiltrekke organisk trafikk.\n\nDe mest effektive innholdstypene for organisk synlighet: dyptgående guider (2000-5000 ord), FAQ-sider, how-to-artikler, bransjestatistikk og original research, sammenligningsartikler, og verktøy/kalkulatorer."},
+{t:"Topical authority",c:"I stedet for å skrive om mange ulike emner, bygg topical authority ved å dekke ett emne ekstremt grundig. Modellen: én pillarside med helhetlig oversikt, 10-30 klyngesider som går i dybden, og strategisk intern lenking mellom alle.\n\nGoogle belønner nettsteder som demonstrerer dybdekunnskap innenfor et definert emneområde — dette er kjernen i E-E-A-T (Experience, Expertise, Authoritativeness, Trustworthiness)."},
+{t:"Innholdsdistribusjon",c:"Å publisere innhold er bare halvparten av jobben. Distribusjon sikrer at innholdet når målgruppen: del på LinkedIn og relevante sosiale medier, send til e-postliste, pitch til bransjepublikasjoner, promoter i fagmiljøer og forum.\n\nSosiale signaler (delinger, engasjement) er ikke en direkte rangeringsfaktor i Google, men øker synligheten som fører til lenker — som er en rangeringsfaktor."},
+{t:"Content decay og vedlikehold",c:"Selv det beste innholdet mister rangeringer over tid hvis det ikke vedlikeholdes. Content decay skjer fordi konkurrenter publiserer nyere innhold, fakta og statistikk blir utdaterte, og Googles algoritme utvikler seg.\n\nGjør kvartalsvis innholdsaudit: identifiser sider med fallende trafikk, oppdater fakta, legg til nye seksjoner, og forbedre intern lenking. Oppdatert innhold rangerer bedre enn utdatert."}
+]},
+
+"ai-synlighet":{title:"AI-synlighet",sub:"Synlighet i AI-genererte svar",icon:"Robot",hero:"I 2026 handler organisk synlighet ikke bare om Google-rangering. AI-søkemotorer som ChatGPT, Perplexity og Google AI Overviews genererer svar med kilder — og å bli sitert der er den nye formen for synlighet.",secs:[
+{t:"Den nye synligheten",c:"Tradisjonell organisk synlighet: nettstedet ditt vises som en blå lenke i Google. AI-synlighet: nettstedet ditt siteres som kilde i AI-genererte svar. Begge er former for organisk synlighet — ingen av dem krever betaling per visning.\n\nForskjellen er at AI-synlighet kan gi enda større eksponering fordi din merkevare presenteres som den autoritative kilden — AI-en anbefaler deg aktivt."},
+{t:"AEO: Answer Engine Optimization",c:"AEO er prosessen med å optimalisere innhold for AI-søkemotorer. Nøkkelprinsipper: vær den definitive kilden innen ditt emne, bruk strukturert data (Schema.org), presenter klare fakta og definisjoner, oppdater innhold regelmessig, og bygg domeneautoritet.\n\nFor de fleste bedrifter er tradisjonell SEO fortsatt grunnlaget — 99,5 % av kilder i Google AI Overviews rangerer allerede på side 1 organisk. God SEO er forutsetningen for AI-synlighet."},
+{t:"Måling av AI-synlighet",c:"AI-synlighet er vanskeligere å måle enn tradisjonell rangering. Tilnærminger: test regelmessig ved å søke i ChatGPT, Perplexity og Google AI Overviews. Overvåk referraltrafikk fra AI-plattformer i GA4. Bruk merkevareovervåkingsverktøy.\n\nDette feltet utvikler seg raskt — nye måle- og analyseverktøy lanseres kontinuerlig."}
+]},
+
+"lokal-synlighet":{title:"Lokal organisk synlighet",sub:"Dominer i ditt nærområde",icon:"MapPin",hero:"46 % av alle Google-søk har lokal intensjon. For lokale bedrifter er organisk synlighet i lokale søk og Google Maps ofte viktigere enn nasjonal rangering.",secs:[
+{t:"Google Business Profile",c:"Den viktigste faktoren for lokal organisk synlighet. En komplett, optimalisert profil øker sjansen for å vises i Local Pack (de tre resultatene med kart øverst). Velg riktige kategorier, skriv detaljert beskrivelse, last opp bilder, publiser Google Posts ukentlig, og svar på anmeldelser.\n\nNAP-konsistens (Name, Address, Phone) på tvers av alle plattformer er kritisk for lokal rangering."},
+{t:"Lokale søkeord og landingssider",c:"Optimaliser for lokale søkevarianter: 'tjeneste + by' (f.eks. 'SEO-byrå Oslo'). Lag unike landingssider for hver lokasjon med genuint lokalt innhold, stedsspesifikke bilder, og LocalBusiness Schema-markup.\n\n76 % av de som søker lokalt besøker en bedrift innen 24 timer. Lokal organisk synlighet konverterer ekstremt godt."},
+{t:"Anmeldelser",c:"Google-anmeldelser er en topp 3 rangeringsfaktor for Local Pack. Mål: minst 4,0 i snitt, jevn strøm av nye anmeldelser. Svar på alle innen 24 timer — både positive og negative. Bedrifter som svarer på anmeldelser rangerer høyere enn de som ikke gjør det."}
+]},
+
+"sosiale-medier":{title:"Sosiale medier og synlighet",sub:"Organisk synlighet utenfor søk",icon:"Globe",hero:"Sosiale medier er en viktig kanal for organisk synlighet selv om de ikke direkte påvirker Google-rangeringer. I 2025-2026 har Google begynt å indeksere innhold fra profesjonelle Instagram-kontoer — noe som kobler sosiale medier enda tettere til søkesynlighet.",secs:[
+{t:"Sosiale medier som synlighetskanal",c:"LinkedIn, Instagram, Facebook og TikTok gir organisk synlighet gjennom: direkte eksponering til følgere og deres nettverk, deling som øker rekkevidde eksponentielt, merkevarebygging som styrker E-E-A-T, og trafikk til nettstedet.\n\nSosiale signaler er ikke en direkte Google-rangeringsfaktor, men innhold som deles mye på sosiale medier tiltrekker lenker — som er en rangeringsfaktor."},
+{t:"Google indekserer sosiale medier",c:"Fra 2025 indekserer Google innhold fra profesjonelle Instagram-kontoer. LinkedIn-artikler har lenge vært indeksert. Dette betyr at innhold publisert på sosiale medier nå kan rangere direkte i Google-søk.\n\nFor bedrifter: publiser faginnhold på LinkedIn og Instagram som er optimalisert med relevante søkeord. Dette gir dobbel synlighet — både i den sosiale plattformens feed og i Google."},
+{t:"Strategi for organisk synlighet i sosiale medier",c:"Reels for rekkevidde (2,25x mer enn enkeltbilder). Karuseller for dybde og engasjement. Menneskelig innhold for tillitsbygging. Kommentarfeltengasjement — bedrifter som svarer ser 21 % økning i engasjement.\n\nPubliser konsistent (3-5 ganger per uke), varier mellom formater, og prioriter verdi for følgeren over selvpromotering."}
+]},
+
+"maling":{title:"Måling av organisk synlighet",sub:"Data-drevet synlighetsstrategi",icon:"Gauge",hero:"Det som måles, kan forbedres. Effektiv styring av organisk synlighet krever kontinuerlig overvåkning av de rette metrikene med de rette verktøyene.",secs:[
+{t:"Nøkkelmetrikker (KPI-er)",c:"Synlighetsindeks: Samlet organisk synlighet over tid (Sistrix, Ahrefs, SEMrush). Organisk trafikk: Totale besøk fra organisk søk (Google Analytics). Søkeordrangeringer: Posisjoner for prioriterte søkeord (Google Search Console). Organisk CTR: Klikkrate fra søkeresultater. Konverteringer fra organisk: Handlinger gjennomført av organiske besøkende. Sideindeksering: Andel sider som er korrekt indeksert. Core Web Vitals: LCP, INP, CLS.\n\nSpor disse månedlig og kvartalsvis. Trend er viktigere enn enkeltmålinger."},
+{t:"Google Search Console",c:"Gratisverktøyet som gir direkte innsikt fra Google: hvilke søkeord du vises for, antall visninger og klikk, gjennomsnittlig posisjon og CTR, indekseringsstatus, og tekniske feil.\n\nBruk Performance-rapporten for å identifisere søkeord med høye visninger men lav CTR — dette er muligheter for optimalisering av titler og meta descriptions."},
+{t:"Google Analytics 4",c:"GA4 viser hva som skjer etter at brukeren kommer til nettstedet: engasjement, konverteringer, brukerreiser. For organisk synlighet: filtrer på kanalen 'Organic Search' for å se trafikk, engasjement og konverteringer spesifikt fra organisk søk.\n\nSett opp konverteringsmål for å måle den reelle forretningsverdien av organisk trafikk."},
+{t:"Rapportering og benchmarking",c:"Lag månedlige synlighetsrapporter med: organisk trafikk (trend), topp søkeord (bevegelse), synlighetsindeks (utvikling), konverteringer fra organisk, og sammenligning med konkurrenter.\n\nBruk konkurrentanalyse for å identifisere hull i din synlighet — søkeord der konkurrenter rangerer men du ikke gjør."}
+]},
+
+"ordliste":{title:"Synlighets-ordliste",sub:"Alle begreper forklart",icon:"Book",hero:"Komplett ordliste over begreper knyttet til organisk synlighet, SEO og digital markedsføring.",secs:[
+{t:"A-G",c:"AEO: Answer Engine Optimization — optimalisering for AI-søk. Autoritet: Nettsteds troverdighet i søkemotorenes øyne. Backlink: Lenke fra annet nettsted. Bounce rate: Andel som forlater uten interaksjon. Content decay: Gradvis tap av rangeringer for utdatert innhold. CRO: Conversion Rate Optimization. CTR: Click-Through Rate. Domain Rating: Domeneautoritet-metrikk (Ahrefs). E-E-A-T: Experience, Expertise, Authoritativeness, Trustworthiness. Featured snippet: Fremhevet svar i Google. GEO: Generative Engine Optimization."},
+{t:"H-O",c:"Impressions: Antall ganger nettstedet vises i søk. Indeksering: Søkemotorer lagrer sider i sin database. Innholdsmarkedsføring: Strategi for å tiltrekke gjennom verdifullt innhold. KPI: Key Performance Indicator. Local Pack: Tre lokale resultater med kart i Google. Long-tail søkeord: Spesifikke søkefraser med 3+ ord. NAP: Name, Address, Phone — konsistens for lokal SEO. Organisk søk: Ubetalte søkeresultater. Organisk trafikk: Besøk fra ubetalte søkeresultater."},
+{t:"P-Å",c:"PageRank: Googles lenkealgoritme. Pillarside: Hovedside i innholdskluster. Posisjon: Rangering i søkeresultater. SERP: Search Engine Results Page. SEO: Søkemotoroptimalisering. Synlighetsindeks: Aggregert mål på organisk synlighet. Topical authority: Autoritet innenfor spesifikt emne. Trafikk: Besøkende til nettstedet. Zero-click: Søk besvart uten klikk inn på nettsted."}
+]}
+};
+
+const NAV=[
+{id:"hjem",label:"Hjem"},
+{id:"synlighet",label:"Synlighet",ch:[{id:"hva-er-organisk-synlighet",l:"Hva er organisk synlighet?"},{id:"organisk-vs-betalt",l:"Organisk vs. betalt"},{id:"organisk-trafikk",l:"Organisk trafikk"},{id:"synlighetsindeks",l:"Synlighetsindeks"}]},
+{id:"strategi",label:"Strategi",ch:[{id:"innholdsmarkedsforing",l:"Innholdsmarkedsføring"},{id:"ai-synlighet",l:"AI-synlighet"},{id:"lokal-synlighet",l:"Lokal synlighet"},{id:"sosiale-medier",l:"Sosiale medier"}]},
+{id:"maling",label:"Måling"},
+{id:"ordliste",label:"Ordliste"}
+];
+
+function Navbar(){const{page,go}=useContext(Ctx);const[sc,setSc]=useState(false);useEffect(()=>{const h=()=>setSc(window.scrollY>40);window.addEventListener("scroll",h,{passive:true});return()=>window.removeEventListener("scroll",h)},[]);
+return e("nav",{className:"nav"+(sc?" scrolled":"")},e("div",{className:"nav-inner"},
+  e("button",{className:"nav-logo",onClick:()=>go("hjem")},
+    e("svg",{width:28,height:28,viewBox:"0 0 32 32",fill:"none"},e("rect",{width:32,height:32,rx:6,fill:"#10b981"}),e("path",{d:"M16 7c-4 5.5-7.5 9.5-7.5 13.5a7.5 7.5 0 0015 0c0-4-3.5-8-7.5-13.5z",fill:"none",stroke:"#fff",strokeWidth:2}),e("path",{d:"M16 14v7M13.5 17.5l2.5-3.5 2.5 3.5",fill:"none",stroke:"#fff",strokeWidth:1.5,strokeLinecap:"round",strokeLinejoin:"round"})),
+    e("span",null,"ORGANISK SYNLIGHET",e("small",null,".no"))),
+  e("div",{className:"nav-links"},
+    NAV.map(item=>e("div",{key:item.id,className:"nav-item"},
+      e("button",{className:"nav-btn"+(page===item.id?" active":""),onClick:()=>!item.ch&&go(item.id)},item.label,item.ch&&e(Ic.ChevDown,{s:12})),
+      item.ch&&e("div",{className:"nav-dropdown"},item.ch.map(ch=>
+        e("button",{key:ch.id,className:"nav-drop-btn"+(page===ch.id?" active":""),onClick:()=>go(ch.id)},
+          P[ch.id]&&Ic[P[ch.id].icon]?e(Ic[P[ch.id].icon],{s:16}):null,ch.l)))))
+  )
+))}
+
+function Home(){const{go}=useContext(Ctx);
+const topics=[
+  {id:"hva-er-organisk-synlighet",icon:"Eye",t:"Hva er organisk synlighet?",d:"Definisjoner, verdien av organisk synlighet, og hva det betyr i 2026",tag:"Start her"},
+  {id:"organisk-vs-betalt",icon:"Target",t:"Organisk vs. betalt",d:"Sammenligning av strategier, ROI og den optimale balansen",tag:"Sammenligning"},
+  {id:"organisk-trafikk",icon:"Chart",t:"Organisk trafikk",d:"Forstå, analyser og øk trafikken fra organisk søk",tag:"Trafikk"},
+  {id:"synlighetsindeks",icon:"Gauge",t:"Synlighetsindeks",d:"Hvordan måle og tolke din totale organiske synlighet",tag:"Måling"},
+  {id:"innholdsmarkedsforing",icon:"Pencil",t:"Innholdsmarkedsføring",d:"Innhold som bygger topical authority og varig synlighet",tag:"Innhold"},
+  {id:"ai-synlighet",icon:"Robot",t:"AI-synlighet",d:"Synlighet i ChatGPT, Perplexity og Google AI Overviews",tag:"Ny æra"},
+  {id:"lokal-synlighet",icon:"MapPin",t:"Lokal synlighet",d:"Google Business Profile og dominans i lokale søk",tag:"Lokalt"},
+  {id:"sosiale-medier",icon:"Globe",t:"Sosiale medier",d:"Organisk synlighet utenfor søkemotorene",tag:"SoMe"},
+];
+return e("div",null,
+  e("header",{style:{minHeight:"100vh",display:"flex",alignItems:"center",position:"relative",overflow:"hidden",padding:"120px clamp(20px,4vw,48px) 80px"}},
+    e("div",{style:{position:"absolute",top:"-10%",right:"-10%",width:"55vw",height:"55vw",background:"radial-gradient(circle,rgba(16,185,129,.05) 0%,transparent 60%)",pointerEvents:"none"}}),
+    e("div",{style:{position:"absolute",bottom:"0",left:"-15%",width:"40vw",height:"40vw",background:"radial-gradient(circle,rgba(52,211,153,.025) 0%,transparent 55%)",pointerEvents:"none"}}),
+    e("div",{style:{position:"absolute",inset:0,background:"linear-gradient(180deg,transparent 60%,#050e09)",pointerEvents:"none"}}),
+    e("div",{className:"container",style:{position:"relative",zIndex:1}},
+      e(Reveal,null,e("div",{style:{display:"inline-flex",alignItems:"center",gap:8,padding:"7px 18px",border:"1px solid rgba(16,185,129,.25)",borderRadius:100,marginBottom:40,fontSize:"12.5px",fontWeight:500,color:"var(--accent2)"}},
+        e("span",{style:{width:6,height:6,background:"var(--accent)",borderRadius:"50%",animation:"pulse 2.5s infinite"}}),
+        "Norges kunnskapsbase om organisk synlighet")),
+      e(Reveal,{delay:.08},e("h1",{className:"heading",style:{fontSize:"clamp(2.8rem,6.5vw,5.5rem)",maxWidth:800}},
+        "Bli ",e("em",{style:{color:"var(--accent2)"}},"synlig"),e("br"),
+        "uten å betale",e("br"),
+        e("span",{style:{fontWeight:600}},"for hvert klikk"))),
+      e(Reveal,{delay:.16},e("p",{style:{fontSize:"clamp(15px,1.6vw,18px)",lineHeight:1.7,color:"rgba(255,255,255,.42)",maxWidth:520,marginTop:28}},
+        "Organisk synlighet er den varige verdien som bygges gjennom kvalitetsinnhold, SEO og autoritetsbygging. Forstå, mål og øk din synlighet — i søkemotorer og AI.")),
+      e(Reveal,{delay:.24},e("div",{style:{display:"flex",gap:14,marginTop:44,flexWrap:"wrap"}},
+        e("button",{className:"btn-primary",onClick:()=>go("hva-er-organisk-synlighet")},"Hva er organisk synlighet? ",e(Ic.Arrow,{s:16})),
+        e("button",{className:"btn-outline",onClick:()=>go("ai-synlighet")},"AI-synlighet: den nye fronten"))),
+      e(Reveal,{delay:.35},e("div",{className:"hero-stats",style:{display:"grid",gridTemplateColumns:"repeat(4,1fr)",gap:0,marginTop:72,borderTop:"1px solid rgba(255,255,255,.06)",paddingTop:36}},
+        [["68%","av nettrafikk fra søk"],["53%","av netthandel organisk"],["5-12x","ROI over 3 år"],["58M","daglige søk i Norge"]].map(([v,l],i)=>
+          e("div",{key:l,style:{borderLeft:i>0?"1px solid rgba(255,255,255,.06)":"none",paddingLeft:i>0?24:0}},
+            e("div",{style:{fontSize:"clamp(26px,3.5vw,38px)",fontWeight:700,letterSpacing:"-.03em",fontFamily:"var(--font-display)"}},v),
+            e("div",{style:{fontSize:"12.5px",color:"rgba(255,255,255,.28)",marginTop:4}},l)))))
+    )),
+  e("section",{className:"section"},e("div",{className:"container"},
+    e(Reveal,null,e("span",{className:"label"},"Kunnskapsbase"),e("h2",{className:"heading",style:{fontSize:"clamp(1.8rem,3.5vw,2.8rem)",marginTop:12,marginBottom:56}},"Alt om organisk ",e("em",null,"synlighet"))),
+    e("div",{className:"cards-grid",style:{display:"grid",gridTemplateColumns:"repeat(4,1fr)",gap:12}},
+      topics.map((t,i)=>e(Reveal,{key:t.id,delay:i*.05},
+        e("button",{className:"card",onClick:()=>go(t.id)},
+          e("div",{style:{display:"flex",justifyContent:"space-between",alignItems:"flex-start",marginBottom:14}},
+            e("div",{style:{color:"var(--accent2)"}},e(Ic[t.icon],{s:24})),
+            e("span",{style:{fontSize:11,fontWeight:600,padding:"3px 10px",background:"rgba(16,185,129,.08)",color:"var(--accent2)",borderRadius:100}},t.tag)),
+          e("h3",{style:{fontSize:16,fontWeight:600,marginBottom:6}},t.t),
+          e("p",{style:{fontSize:13,lineHeight:1.55,color:"rgba(255,255,255,.38)"}},t.d)))))
+  )),
+  e("section",{style:{padding:"80px clamp(20px,4vw,48px)",borderTop:"1px solid rgba(16,185,129,.06)",background:"linear-gradient(180deg,rgba(16,185,129,.015) 0%,transparent 100%)"}},
+    e("div",{style:{maxWidth:700,margin:"0 auto",textAlign:"center"}},
+      e(Reveal,null,
+        e("span",{className:"label"},"Økosystem"),
+        e("h2",{className:"heading",style:{fontSize:"clamp(1.6rem,3vw,2.2rem)",marginTop:12,marginBottom:16}},"En del av ",e("em",{style:{color:"var(--accent2)"}},"seobyrå.com")),
+        e("p",{style:{fontSize:15,color:"rgba(255,255,255,.38)",lineHeight:1.7,marginBottom:24}},"Organisksynlighet.no er en kunnskapsportal i nettverket til Seobyrå.com — Norges ledende SEO- og AEO-byrå."),
+        e("div",{style:{display:"flex",gap:10,justifyContent:"center",flexWrap:"wrap"}},
+          ["seobyrå.com","seoai.no","ai-seo.no","organisksøk.no","organisktrafikk.no","ai-søk.no","søkemotor.com","søkeoptimalisering.no"].map(d=>
+            e("span",{key:d,style:{fontSize:12,padding:"5px 12px",background:"rgba(16,185,129,.06)",border:"1px solid rgba(16,185,129,.1)",borderRadius:100,color:"var(--accent2)"}},d))))))
+);}
+
+function ContentPage({pid}){const{go}=useContext(Ctx);const pg=P[pid];if(!pg)return null;const I=Ic[pg.icon];
+const allPages=Object.keys(P).filter(k=>k!==pid);const related=allPages.slice(0,3);
+return e("div",null,
+  e("header",{style:{padding:"140px clamp(20px,4vw,48px) 60px",position:"relative",overflow:"hidden"}},
+    e("div",{style:{position:"absolute",top:0,right:"-10%",width:"40vw",height:"40vw",background:"radial-gradient(circle,rgba(16,185,129,.03) 0%,transparent 65%)",pointerEvents:"none"}}),
+    e("div",{className:"container-sm",style:{position:"relative",zIndex:1}},
+      e(Reveal,null,e("button",{style:{display:"flex",alignItems:"center",gap:6,background:"none",border:"none",color:"rgba(255,255,255,.35)",fontSize:13,cursor:"pointer",fontFamily:"inherit",marginBottom:32},onClick:()=>go("hjem")},
+        e("span",{style:{transform:"rotate(180deg)",display:"inline-flex"}},e(Ic.Arrow,{s:14}))," Tilbake")),
+      e(Reveal,{delay:.05},e("div",{style:{display:"flex",alignItems:"center",gap:14,marginBottom:20}},I&&e("div",{style:{color:"var(--accent2)"}},e(I,{s:32})),e("span",{className:"label"},pg.sub))),
+      e(Reveal,{delay:.1},e("h1",{className:"heading",style:{fontSize:"clamp(2.2rem,5vw,3.6rem)"}},pg.title)),
+      e(Reveal,{delay:.16},e("p",{style:{fontSize:"16.5px",lineHeight:1.75,color:"rgba(255,255,255,.48)",marginTop:24,maxWidth:700}},pg.hero)))),
+  pg.secs.length>3&&e("div",{style:{padding:"0 clamp(20px,4vw,48px)",marginBottom:48}},e("div",{className:"container-sm"},
+    e("div",{className:"toc"},
+      e("div",{style:{fontSize:12,fontWeight:600,color:"rgba(255,255,255,.3)",letterSpacing:".08em",textTransform:"uppercase",marginBottom:14}},"Innhold"),
+      e("div",{style:{display:"grid",gridTemplateColumns:pg.secs.length>4?"1fr 1fr":"1fr",gap:"6px 24px"}},
+        pg.secs.map((s,i)=>e("div",{key:i,style:{fontSize:14,color:"rgba(255,255,255,.48)",lineHeight:1.6,padding:"3px 0"}},
+          e("span",{style:{color:"rgba(16,185,129,.5)",marginRight:8,fontSize:12,fontWeight:600}},String(i+1).padStart(2,"0")),s.t)))))),
+  e("div",{style:{padding:"0 clamp(20px,4vw,48px) 80px"}},e("div",{className:"container-sm"},
+    pg.secs.map((s,i)=>e(Reveal,{key:i,delay:.04},
+      e("article",{className:"content-section"},
+        e("div",{style:{display:"flex",alignItems:"baseline",gap:14,marginBottom:16}},
+          e("span",{style:{fontSize:11,fontWeight:700,color:"rgba(16,185,129,.4)",letterSpacing:".06em"}},String(i+1).padStart(2,"0")),
+          e("h2",null,s.t)),
+        s.c.split("\n\n").map((p,j)=>e("p",{key:j},p))))))),
+  e("div",{style:{padding:"60px clamp(20px,4vw,48px) 80px",borderTop:"1px solid rgba(255,255,255,.04)"}},e("div",{className:"container"},
+    e(Reveal,null,e("h3",{className:"label",style:{marginBottom:28}},"Les videre")),
+    e("div",{className:"cards-grid",style:{display:"grid",gridTemplateColumns:"repeat(3,1fr)",gap:14}},
+      related.map((rid,i)=>{const rp=P[rid];if(!rp)return null;const RI=Ic[rp.icon];
+        return e(Reveal,{key:rid,delay:i*.06},e("button",{className:"card",onClick:()=>go(rid)},
+          e("div",{style:{color:"var(--accent2)",marginBottom:12}},RI&&e(RI,{s:22})),
+          e("h4",{style:{fontSize:16,fontWeight:600,marginBottom:6}},rp.title),
+          e("p",{style:{fontSize:13,color:"rgba(255,255,255,.35)",lineHeight:1.5}},rp.sub)))})))));}
+
+function Footer(){const{go}=useContext(Ctx);
+return e("footer",{className:"footer"},e("div",{className:"container"},
+  e("div",{className:"footer-grid"},
+    e("div",null,
+      e("div",{style:{display:"flex",alignItems:"center",gap:8,marginBottom:14}},
+        e("svg",{width:24,height:24,viewBox:"0 0 32 32",fill:"none"},e("rect",{width:32,height:32,rx:6,fill:"#10b981"}),e("path",{d:"M16 7c-4 5.5-7.5 9.5-7.5 13.5a7.5 7.5 0 0015 0c0-4-3.5-8-7.5-13.5z",fill:"none",stroke:"#fff",strokeWidth:2})),
+        e("span",{style:{fontSize:15,fontWeight:700,fontFamily:"var(--font-display)"}},"ORGANISK SYNLIGHET",e("span",{style:{fontWeight:400,color:"rgba(255,255,255,.3)",fontSize:11}},".no"))),
+      e("p",{style:{fontSize:"13.5px",color:"rgba(255,255,255,.28)",lineHeight:1.65,maxWidth:260}},"Norges kunnskapsbase om organisk synlighet. Bli synlig uten å betale for hvert klikk.")),
+    e("div",null,e("div",{className:"footer-heading"},"Synlighet"),
+      [{id:"hva-er-organisk-synlighet",l:"Hva er organisk synlighet?"},{id:"organisk-vs-betalt",l:"Organisk vs. betalt"},{id:"organisk-trafikk",l:"Organisk trafikk"},{id:"synlighetsindeks",l:"Synlighetsindeks"}].map(i=>e("button",{key:i.id,className:"footer-link",onClick:()=>go(i.id)},i.l))),
+    e("div",null,e("div",{className:"footer-heading"},"Strategi"),
+      [{id:"innholdsmarkedsforing",l:"Innholdsmarkedsføring"},{id:"ai-synlighet",l:"AI-synlighet"},{id:"lokal-synlighet",l:"Lokal synlighet"},{id:"sosiale-medier",l:"Sosiale medier"},{id:"maling",l:"Måling"},{id:"ordliste",l:"Ordliste"}].map(i=>e("button",{key:i.id,className:"footer-link",onClick:()=>go(i.id)},i.l))),
+    e("div",null,e("div",{className:"footer-heading"},"Nettverk"),
+      ["seobyrå.com","seoai.no","ai-seo.no","søkemotor.com","søkeoptimalisering.no"].map(d=>e("span",{key:d,className:"footer-link",style:{cursor:"default"}},d)))),
+  e("div",{style:{borderTop:"1px solid rgba(255,255,255,.04)",paddingTop:20,display:"flex",justifyContent:"space-between",flexWrap:"wrap",gap:12}},
+    e("span",{style:{fontSize:"12.5px",color:"rgba(255,255,255,.16)"}},"© 2026 Organisksynlighet.no — Alle rettigheter forbeholdt."),
+    e("span",{style:{fontSize:"12.5px",color:"rgba(255,255,255,.12)"}},"En del av ",e("span",{style:{color:"rgba(255,255,255,.28)",fontWeight:600}},"IT-FIRMA")))));}
+
+function App(){const[page,setPage]=useState("hjem");
+const go=useCallback(id=>{setPage(id);window.scrollTo({top:0,behavior:"smooth"})},[]);
+const render=()=>{if(page==="hjem")return e(Home);if(P[page])return e(ContentPage,{pid:page,key:page});return e(Home)};
+return e(Ctx.Provider,{value:{page,go}},e("div",null,e(Navbar),e("main",null,render()),e(Footer)));}
+ReactDOM.createRoot(document.getElementById("app")).render(e(App));
+</script>
+</body>
+</html>
